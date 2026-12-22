@@ -24,4 +24,4 @@ TypeScript, React, Next.js, Tailwind CSS e Supabase (PostgreSQL) nos produtos. P
 
 ## Fala comigo
 
-Achou um erro na Régua ou tem uma ideia para ela? [Abra uma issue](https://github.com/demetriusbraga10/regua-da-releitura/issues). Para o resto, estou no [Instagram](https://www.instagram.com/demetriusgbraga/).
+Achou um erro na Régua ou tem uma ideia para ela? [Abra uma issue](https://github.com/demetriusbraga10/regua-da-releitura/issues). Para o resto, estou no [LinkedIn](https://www.linkedin.com/in/demetriusgbraga).
